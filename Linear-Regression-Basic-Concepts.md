@@ -1,11 +1,5 @@
 # Linear Regression 의 가설과 비용
 
-### 목차
-[1. Linear Hypothesis](#Linear-Hypothesis)
-
-[2. 테스트 순서](#테스트-순서)
-
-[3. 비용함수의 최소화](#비용함수의-최소화---실습)
 
 ### Linear Hypothesis
 
