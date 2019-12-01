@@ -1,5 +1,12 @@
 # Linear Regression 의 가설과 비용
 
+### 목차
+[1. Linear Hypothesis](#Linear-Hypothesis)
+
+[2. 테스트 순서](#테스트-순서)
+
+[3. 비용함수의 최소화](#비용함수의-최소화---실습)
+
 ### Linear Hypothesis
 
 * 예시
@@ -26,5 +33,4 @@
 
 
 ### 비용함수의 최소화 - 실습
-
-[http://localhost:8888/notebooks/Linear%20Regression_1.ipynb](http://localhost:8888/notebooks/Linear Regression_1.ipynb)
+http://localhost:8888/notebooks/Linear%20Regression_1.ipynb
